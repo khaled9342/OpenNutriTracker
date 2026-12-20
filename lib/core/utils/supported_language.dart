@@ -18,7 +18,8 @@ enum SupportedLanguage {
   tr,
   uk,
   hu,
-  es;
+  es,
+  fr;
 
   factory SupportedLanguage.fromCode(String localeCode) {
     final languageCode = localeCode.split('_').first;
@@ -45,6 +46,8 @@ enum SupportedLanguage {
         return SupportedLanguage.hu;
       case 'es':
         return SupportedLanguage.es;
+      case 'fr':
+        return SupportedLanguage.fr;
       default:
         return SupportedLanguage.en;
     }

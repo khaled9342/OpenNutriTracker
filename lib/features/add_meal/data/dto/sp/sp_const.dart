@@ -187,6 +187,8 @@ class SPConst {
         return 'tr';
       case SupportedLanguage.uk:
         return 'uk';
+      case SupportedLanguage.fr:
+        return 'fr';
       case SupportedLanguage.hu:
       case SupportedLanguage.es:
         // food_translation has no Hungarian or Spanish rows yet. Returning
